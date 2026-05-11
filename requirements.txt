@@ -1,0 +1,35 @@
+# Core data
+numpy
+pandas
+scipy
+
+# Machine learning
+scikit-learn
+xgboost
+lightgbm
+
+# Geospatial
+geopandas
+shapely
+
+# Visualization
+matplotlib
+seaborn
+plotly
+cartopy
+contextily
+
+# Notebooks
+jupyter
+jupyterlab
+ipykernel
+
+# Utilities
+requests
+tqdm
+python-dotenv
+xarray
+netCDF4
+ijson
+earthaccess
+dask
