@@ -1,0 +1,87 @@
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+*.whl
+site-packages/
+
+# Jupyter (keep notebooks, ignore checkpoints)
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# Data files
+*.csv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.nc4
+*.tif
+*.tiff
+*.geojson
+*.json
+data/raw/
+data/processed/
+data/interim/
+
+# Model artifacts
+models/
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encdata
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Logs & temp
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# Outputs
+outputs/
+results/
+figures/
+reports/
