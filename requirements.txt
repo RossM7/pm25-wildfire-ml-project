@@ -18,6 +18,7 @@ seaborn
 plotly
 cartopy
 contextily
+shap
 
 # Notebooks
 jupyter
