@@ -1,0 +1,13 @@
+
+ANN PM2.5 experiment
+
+Observations:
+- Training converged smoothly
+- Validation loss plateaued around epoch 37
+- Batch size 256 trained much faster than 50
+- Fire-related features appeared important
+
+Things to try next:
+- Add dropout
+- Test deeper architecture
+- Compare against XGBoost, Random Forest, etc
