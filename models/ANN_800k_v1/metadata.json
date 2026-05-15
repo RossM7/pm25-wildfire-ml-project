@@ -34,7 +34,7 @@
     ],
     "batch_size": 256,
     "max_epochs": 100,
-    "epochs_trained": 46,
+    "epochs_trained": 36,
     "train_years": [
         2012,
         2013,
@@ -49,7 +49,7 @@
     "n_train_samples": 621616,
     "n_val_samples": 80664,
     "n_test_samples": 91054,
-    "best_epoch": 36,
-    "best_val_loss": 0.18339253962039948,
-    "best_val_mae": 0.3278431296348572
+    "best_epoch": 26,
+    "best_val_loss": 0.31852054595947266,
+    "best_val_mae": 0.3903375267982483
 }
