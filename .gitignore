@@ -87,3 +87,9 @@ outputs/
 results/
 figures/
 reports/
+
+#Un-ignore these files
+!models/history.json
+!models/metadata.json
+!models/x_scaler.pkl
+!models/y_scaler.pkl
