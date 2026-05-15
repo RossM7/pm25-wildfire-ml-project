@@ -87,3 +87,7 @@ outputs/
 results/
 figures/
 reports/
+
+#Un-ignore these files
+!models/**/*.json
+!models/**/*.pkl
