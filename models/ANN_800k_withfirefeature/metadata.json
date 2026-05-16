@@ -1,5 +1,5 @@
 {
-    "target_variable": "log_PM25",
+    "target_variable": "log of PM25 concentration prediction",
     "feature_columns": [
         "lat",
         "lon",
@@ -34,7 +34,11 @@
     ],
     "batch_size": 256,
     "max_epochs": 100,
-    "epochs_trained": 46,
+<<<<<<<< HEAD:models/ANN_800k_withfirefeature/metadata.json
+    "epochs_trained": 41,
+========
+    "epochs_trained": 36,
+>>>>>>>> main:models/ANN_800k_v1/metadata.json
     "train_years": [
         2012,
         2013,
@@ -46,10 +50,19 @@
     ],
     "validation_year": 2019,
     "test_year": 2020,
+<<<<<<<< HEAD:models/ANN_800k_withfirefeature/metadata.json
+    "n_train_samples": 626964,
+    "n_val_samples": 81319,
+    "n_test_samples": 91717,
+    "best_epoch": 31,
+    "best_val_loss": 0.32573336362838745,
+    "best_val_mae": 0.3917369544506073
+========
     "n_train_samples": 621616,
     "n_val_samples": 80664,
     "n_test_samples": 91054,
-    "best_epoch": 36,
-    "best_val_loss": 0.3142823576927185,
-    "best_val_mae": 0.3875962197780609
+    "best_epoch": 26,
+    "best_val_loss": 0.31852054595947266,
+    "best_val_mae": 0.3903375267982483
+>>>>>>>> main:models/ANN_800k_v1/metadata.json
 }
