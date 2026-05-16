@@ -1,5 +1,5 @@
 {
-    "target_variable": "log_PM25",
+    "target_variable": "log of PM25 concentration prediction",
     "feature_columns": [
         "lat",
         "lon",
@@ -32,7 +32,7 @@
     ],
     "batch_size": 256,
     "max_epochs": 100,
-    "epochs_trained": 55,
+    "epochs_trained": 45,
     "train_years": [
         2012,
         2013,
@@ -44,10 +44,10 @@
     ],
     "validation_year": 2019,
     "test_year": 2020,
-    "n_train_samples": 621616,
-    "n_val_samples": 80664,
-    "n_test_samples": 91054,
-    "best_epoch": 45,
-    "best_val_loss": 0.3098030984401703,
-    "best_val_mae": 0.38655567169189453
+    "n_train_samples": 626964,
+    "n_val_samples": 81319,
+    "n_test_samples": 91717,
+    "best_epoch": 35,
+    "best_val_loss": 0.3199057877063751,
+    "best_val_mae": 0.3901430666446686
 }
