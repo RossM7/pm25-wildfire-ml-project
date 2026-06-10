@@ -1,0 +1,11 @@
+
+ANN PM2.5 experiment with full dataset. See metadata for specifics of model.
+
+Observations:
+- 
+- 
+
+Things to try next:
+- 
+- 
+
