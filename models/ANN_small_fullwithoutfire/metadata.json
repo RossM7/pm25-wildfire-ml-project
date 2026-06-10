@@ -1,0 +1,57 @@
+{
+    "target_variable": "log of PM25 concentration prediction",
+    "target_column": "log_CNN_PM25",
+    "feature_columns": [
+        "lat",
+        "lon",
+        "log_TOTEXTTAU",
+        "log_TOTABSTAU",
+        "QV2M",
+        "T2M",
+        "log_COSC",
+        "PS",
+        "ALBEDO",
+        "EMIS",
+        "DISPH",
+        "V2M",
+        "SLP",
+        "log_O3",
+        "month_cos"
+    ],
+    "architecture": [
+        64,
+        32,
+        16,
+        1
+    ],
+    "optimizer": "Adam",
+    "learning_rate": 0.0010000000474974513,
+    "loss_function": "mse",
+    "metrics": [
+        "loss",
+        "compile_metrics"
+    ],
+    "batch_size": 2048,
+    "max_epochs": 100,
+    "epochs_trained": 62,
+    "train_years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
+    ],
+    "validation_year": 2019,
+    "test_year": 2020,
+    "use_sample": false,
+    "max_sample_rows": 800000,
+    "random_state": 521,
+    "n_train_samples": 9980750,
+    "n_val_samples": 1290650,
+    "n_test_samples": 1456650,
+    "best_epoch": 52,
+    "best_val_loss": 0.24373871088027954,
+    "best_val_mae": 0.37730568647384644
+}
