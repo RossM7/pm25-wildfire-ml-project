@@ -39,13 +39,12 @@ Key findings:
 - Model errors increased during extreme wildfire smoke events, highlighting the
   difficulty of predicting rare, high-PM2.5 conditions.
 
-See the final project report for complete methodology, results, and spatial analyses.
 See the [final project report](./PM25_Machine_Learning_Final_Report.pdf) for complete methodology,
 results, and spatial analyses.
 
 ## Example Prediction
 
-![ANN PM2.5 prediction, ground truth, and residuals](figures/ann_prediction_example.png)
+![ANN PM2.5 prediction, ground truth, and residuals](ComparisonPlot.png)
 
 Example ANN prediction compared with NASA HAQAST PM2.5 during a 2020 wildfire smoke event.
 
